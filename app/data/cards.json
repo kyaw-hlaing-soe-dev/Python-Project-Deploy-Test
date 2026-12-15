@@ -1,0 +1,222 @@
+[
+  {
+    "id": 0,
+    "name": "The Fool",
+    "description": "A traveler stands at the edge of a new journey, open to possibility.",
+    "upright_meaning": "A fresh start invites curiosity, optimism, and a leap of faith.",
+    "reversed_meaning": "Pause before acting; uncertainty or carelessness may be clouding a new start.",
+    "love_meaning": "Welcome new connections with openness while keeping healthy boundaries.",
+    "career_meaning": "A new opportunity favors curiosity, experimentation, and thoughtful initiative.",
+    "keywords": ["beginnings", "freedom", "curiosity"]
+  },
+  {
+    "id": 1,
+    "name": "The Magician",
+    "description": "A focused creator brings ideas into the world using the tools at hand.",
+    "upright_meaning": "Resourcefulness and clear intention help turn an idea into action.",
+    "reversed_meaning": "Scattered effort or overconfidence may keep your abilities from being used well.",
+    "love_meaning": "Honest communication and intentional effort can strengthen a connection.",
+    "career_meaning": "Use your skills and available resources to make practical progress.",
+    "keywords": ["initiative", "skill", "creation"]
+  },
+  {
+    "id": 2,
+    "name": "The High Priestess",
+    "description": "A quiet guardian represents inner knowledge, mystery, and careful observation.",
+    "upright_meaning": "Listen closely to intuition and allow hidden information time to emerge.",
+    "reversed_meaning": "Noise, doubt, or withheld information may be making it hard to trust your judgment.",
+    "love_meaning": "Make room for emotional honesty and listen to what is not yet being said.",
+    "career_meaning": "Observe the situation carefully and seek clarity before making a decision.",
+    "keywords": ["intuition", "mystery", "reflection"]
+  },
+  {
+    "id": 3,
+    "name": "The Empress",
+    "description": "A nurturing figure embodies creativity, care, and connection with the natural world.",
+    "upright_meaning": "Growth comes through care, creativity, and attention to what needs tending.",
+    "reversed_meaning": "Neglecting your own needs or overgiving may be disrupting a healthy balance.",
+    "love_meaning": "Warmth, care, and mutual support help affection grow.",
+    "career_meaning": "Creative collaboration and a supportive environment can help a project flourish.",
+    "keywords": ["nurturing", "creativity", "growth"]
+  },
+  {
+    "id": 4,
+    "name": "The Emperor",
+    "description": "A steady leader represents structure, responsibility, and considered authority.",
+    "upright_meaning": "Clear plans and reliable boundaries provide a strong foundation.",
+    "reversed_meaning": "Excessive control or weak structure may be getting in the way of progress.",
+    "love_meaning": "Trust grows when both people offer reliability without trying to control one another.",
+    "career_meaning": "Organization, accountability, and practical leadership support progress.",
+    "keywords": ["structure", "leadership", "stability"]
+  },
+  {
+    "id": 5,
+    "name": "The Hierophant",
+    "description": "A teacher connects shared traditions with learning and community.",
+    "upright_meaning": "Guidance, shared values, or established practices can offer useful direction.",
+    "reversed_meaning": "Question whether inherited rules still fit your situation and values.",
+    "love_meaning": "Discuss shared values and expectations to understand what commitment means to each of you.",
+    "career_meaning": "Mentorship, training, or established methods may help you build confidence.",
+    "keywords": ["learning", "tradition", "guidance"]
+  },
+  {
+    "id": 6,
+    "name": "The Lovers",
+    "description": "Two figures represent meaningful connection, choice, and alignment with values.",
+    "upright_meaning": "A choice becomes clearer when it aligns with honesty and deeply held values.",
+    "reversed_meaning": "Mixed priorities or poor communication may be creating distance or indecision.",
+    "love_meaning": "Mutual respect and candid conversation can deepen a meaningful bond.",
+    "career_meaning": "Choose partnerships and opportunities that fit your values and long-term aims.",
+    "keywords": ["connection", "choice", "harmony"]
+  },
+  {
+    "id": 7,
+    "name": "The Chariot",
+    "description": "A determined traveler guides opposing forces toward a chosen destination.",
+    "upright_meaning": "Focus and self-discipline can help you move through competing demands.",
+    "reversed_meaning": "A loss of direction or forced momentum may call for a pause and reset.",
+    "love_meaning": "Shared direction matters; make sure determination leaves room for both people.",
+    "career_meaning": "Set a clear goal and direct your effort steadily rather than rushing.",
+    "keywords": ["determination", "focus", "direction"]
+  },
+  {
+    "id": 8,
+    "name": "Strength",
+    "description": "A calm presence meets a powerful creature with patience and compassion.",
+    "upright_meaning": "Gentle persistence and self-trust are more useful than force.",
+    "reversed_meaning": "Self-doubt or frustration may be asking for patience and renewed care.",
+    "love_meaning": "Compassionate honesty can help both people feel safe enough to be vulnerable.",
+    "career_meaning": "Steady confidence and thoughtful persistence can help with a demanding task.",
+    "keywords": ["courage", "patience", "compassion"]
+  },
+  {
+    "id": 9,
+    "name": "The Hermit",
+    "description": "A solitary guide carries a light while seeking insight through quiet reflection.",
+    "upright_meaning": "Time alone can help you clarify what matters and find your own direction.",
+    "reversed_meaning": "Isolation may be limiting your perspective; consider reconnecting with trusted people.",
+    "love_meaning": "Respect the need for space while keeping communication open and kind.",
+    "career_meaning": "Quiet study or focused reflection may reveal the next useful step.",
+    "keywords": ["reflection", "solitude", "wisdom"]
+  },
+  {
+    "id": 10,
+    "name": "Wheel of Fortune",
+    "description": "A turning wheel evokes cycles, changing circumstances, and unexpected openings.",
+    "upright_meaning": "Circumstances are shifting; stay adaptable and notice emerging opportunities.",
+    "reversed_meaning": "A difficult cycle may feel persistent, but small choices can restore a sense of agency.",
+    "love_meaning": "A relationship may be entering a new phase; respond with flexibility and care.",
+    "career_meaning": "Changing conditions may open a door, so stay prepared to adapt.",
+    "keywords": ["change", "cycles", "opportunity"]
+  },
+  {
+    "id": 11,
+    "name": "Justice",
+    "description": "A balanced figure weighs evidence and considers the consequences of each choice.",
+    "upright_meaning": "Fairness and careful accountability bring clarity to an important decision.",
+    "reversed_meaning": "Bias or incomplete information may be affecting what seems fair.",
+    "love_meaning": "A balanced relationship depends on honest conversation and shared responsibility.",
+    "career_meaning": "Review agreements and decisions carefully, aiming for fairness and accuracy.",
+    "keywords": ["fairness", "clarity", "accountability"]
+  },
+  {
+    "id": 12,
+    "name": "The Hanged Man",
+    "description": "A suspended figure sees familiar circumstances from an unusual perspective.",
+    "upright_meaning": "A deliberate pause can reveal a perspective that was easy to miss.",
+    "reversed_meaning": "Waiting without reflection may be keeping you stuck; consider what can change.",
+    "love_meaning": "A pause can help each person understand the relationship from a different viewpoint.",
+    "career_meaning": "Step back from a stalled problem and reconsider your assumptions.",
+    "keywords": ["pause", "perspective", "patience"]
+  },
+  {
+    "id": 13,
+    "name": "Death",
+    "description": "A symbolic ending makes room for transformation and a different beginning.",
+    "upright_meaning": "An ending or transition can clear space for meaningful change.",
+    "reversed_meaning": "Resistance to change may be extending a situation that is ready to shift.",
+    "love_meaning": "A relationship may need to release old patterns to make room for a healthier dynamic.",
+    "career_meaning": "Letting go of an outdated approach can create room for a new direction.",
+    "keywords": ["transition", "release", "renewal"]
+  },
+  {
+    "id": 14,
+    "name": "Temperance",
+    "description": "A measured figure blends contrasting elements into a sustainable balance.",
+    "upright_meaning": "Steady adjustments and moderation can help different needs work together.",
+    "reversed_meaning": "Imbalance or impatience may be a sign to slow down and reassess.",
+    "love_meaning": "Patience and compromise can help build a balanced connection.",
+    "career_meaning": "A measured pace and thoughtful collaboration are likely to be more sustainable.",
+    "keywords": ["balance", "moderation", "harmony"]
+  },
+  {
+    "id": 15,
+    "name": "The Devil",
+    "description": "A dramatic figure represents attachment, temptation, and the patterns that constrain us.",
+    "upright_meaning": "Notice habits or attachments that are limiting your choices and sense of agency.",
+    "reversed_meaning": "Recognizing an unhealthy pattern can be the first step toward loosening its hold.",
+    "love_meaning": "Consider whether a bond supports mutual respect or depends on unhealthy attachment.",
+    "career_meaning": "Look for pressures or habits that are narrowing your choices at work.",
+    "keywords": ["attachment", "awareness", "choice"]
+  },
+  {
+    "id": 16,
+    "name": "The Tower",
+    "description": "A sudden disruption reveals that an old structure may no longer be sustainable.",
+    "upright_meaning": "An unexpected disruption can expose what needs to be rebuilt more honestly.",
+    "reversed_meaning": "Avoiding a necessary change may prolong tension; take manageable steps toward clarity.",
+    "love_meaning": "An honest conversation can challenge old assumptions and create room for change.",
+    "career_meaning": "A setback may reveal a weak process that can be rebuilt with better foundations.",
+    "keywords": ["disruption", "revelation", "rebuilding"]
+  },
+  {
+    "id": 17,
+    "name": "The Star",
+    "description": "A quiet figure beneath the stars symbolizes renewal, openness, and inspiration.",
+    "upright_meaning": "Hope, inspiration, and renewal can help restore a sense of possibility.",
+    "reversed_meaning": "Discouragement may be obscuring progress; make room for small signs of renewal.",
+    "love_meaning": "Openness and gentle optimism can support trust as a connection grows.",
+    "career_meaning": "Reconnect with a meaningful goal and take practical steps toward it.",
+    "keywords": ["hope", "healing", "inspiration"]
+  },
+  {
+    "id": 18,
+    "name": "The Moon",
+    "description": "A moonlit path represents dreams, uncertainty, and the need to look beneath the surface.",
+    "upright_meaning": "Move thoughtfully through uncertainty and distinguish intuition from assumption.",
+    "reversed_meaning": "Confusion may be lifting, though important details still deserve careful attention.",
+    "love_meaning": "Ask gentle questions rather than relying on assumptions about another person's feelings.",
+    "career_meaning": "Clarify unclear expectations before making a consequential work decision.",
+    "keywords": ["intuition", "uncertainty", "dreams"]
+  },
+  {
+    "id": 19,
+    "name": "The Sun",
+    "description": "A bright sun brings warmth, vitality, and a clear view of what is growing.",
+    "upright_meaning": "Clarity and warmth make it easier to appreciate progress and share your energy.",
+    "reversed_meaning": "Temporary frustration may be dimming your view; notice what is still working.",
+    "love_meaning": "Joyful honesty and shared appreciation can bring warmth to a relationship.",
+    "career_meaning": "Visible progress and clear communication can help a project gain momentum.",
+    "keywords": ["joy", "clarity", "vitality"]
+  },
+  {
+    "id": 20,
+    "name": "Judgement",
+    "description": "A moment of awakening invites an honest review and a considered new response.",
+    "upright_meaning": "Reflect on what you have learned and decide how you want to move forward.",
+    "reversed_meaning": "Harsh self-criticism or hesitation may be making it difficult to respond to change.",
+    "love_meaning": "An honest review of shared patterns can support forgiveness and a more intentional future.",
+    "career_meaning": "Take stock of your experience and make a deliberate choice about your next direction.",
+    "keywords": ["reflection", "renewal", "calling"]
+  },
+  {
+    "id": 21,
+    "name": "The World",
+    "description": "A completed cycle represents integration, achievement, and readiness for what follows.",
+    "upright_meaning": "A meaningful cycle is reaching completion; acknowledge what you have accomplished.",
+    "reversed_meaning": "A lingering detail or unfinished task may need attention before you feel complete.",
+    "love_meaning": "Shared growth and mutual acceptance can bring a relationship into a satisfying new phase.",
+    "career_meaning": "Recognize a completed milestone and consider how to build on what you have learned.",
+    "keywords": ["completion", "integration", "achievement"]
+  }
+]
